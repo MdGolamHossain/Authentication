@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Test Auth</string>
+    <string name="token">token</string>
+</resources>
